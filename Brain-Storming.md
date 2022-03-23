@@ -21,5 +21,6 @@ Division of Work:
 
 Assets:
  - Most stuff will be taken from Unity Library
+    - SUPERCYAN (Zombie/Character assets)
  - If we don't have a premade asset, we will make it ourselves
  - Most of the characters and weapons will have a simple design
