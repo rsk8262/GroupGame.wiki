@@ -6,8 +6,8 @@ insert here
 ## Unity Store:
 
 1. Character Pack: Zombie Sample
- * Zombie model, animations
- * https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/character-pack-zombie-sample-131604
+    * Zombie model, animations
+    * https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/character-pack-zombie-sample-131604
 
 * Free zombie character sounds
 - Zombie sounds
