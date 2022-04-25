@@ -61,7 +61,7 @@ insert here
 * WeaponSpawner - the weapon spawner/cluster manager
 
 # UML
-INSERT HERE Q
+![](https://github.com/rsk8262/GroupGame/blob/main/UML%20class.png)
 
 # Coding Guidelines
 * All code is organized based on in-class conventions
