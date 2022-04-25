@@ -4,30 +4,39 @@ insert here
 # Asset List
 
 ## Unity Store:
+
 * Character Pack: Zombie Sample
 - Zombie model, animations
 - https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/character-pack-zombie-sample-131604
+
 * Free zombie character sounds
 - Zombie sounds
 - https://assetstore.unity.com/packages/audio/sound-fx/creatures/free-zombie-character-sounds-141740
+
 * Low poly Treasure pack
 - objectives/chests in the game
 - https://assetstore.unity.com/packages/3d/props/low-poly-treasure-chest-pack-126963
+
 * Maze generator
 - The backbone for the maze generated within the game (modified by Qadeem)
 - https://assetstore.unity.com/packages/tools/modeling/maze-generator-38689
+
 * POLYGON weapons
 - Weapons utilized within this project
 - https://assetstore.unity.com/packages/3d/props/guns/polygon-weapons-157724
+
 * Post-apocalypse Gun demo
 - Sounds for the rifle
 - https://assetstore.unity.com/packages/audio/sound-fx/weapons/post-apocalypse-guns-demo-33515
+
 * Simple Modern Crosshairs
 - 2D crosshair bitmap
 - https://assetstore.unity.com/packages/2d/gui/icons/simple-modern-crosshairs-pack-1-79034
+
 * Weapons of choice
 - Pistol sound
 - https://assetstore.unity.com/packages/audio/sound-fx/weapons/weapons-of-choice-free-101807
+
 * Background image from https://wallpaper-house.com/data/out/5/wallpaper2you_58448.jpg
 
 ## Self-made
